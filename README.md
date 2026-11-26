@@ -71,7 +71,7 @@ node server.js
 
 Visit:
 
-http://localhost:3000
+http://localhost:8080
 
 Use the port configured in your server if it differs from 3000.
 
